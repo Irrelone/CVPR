@@ -1,15 +1,15 @@
-# Elasticsearch
-[![8.17](https://github.com/elastic/elasticsearch-ruby/actions/workflows/8.17.yml/badge.svg?branch=8.17)](https://github.com/elastic/elasticsearch-ruby/actions/workflows/8.17.yml) [![8.18](https://github.com/elastic/elasticsearch-ruby/actions/workflows/8.18.yml/badge.svg?branch=8.18)](https://github.com/elastic/elasticsearch-ruby/actions/workflows/8.18.yml) [![9.0](https://github.com/elastic/elasticsearch-ruby/actions/workflows/9.0.yml/badge.svg?branch=9.0)](https://github.com/elastic/elasticsearch-ruby/actions/workflows/9.0.yml) [![main](https://github.com/elastic/elasticsearch-ruby/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/elastic/elasticsearch-ruby/actions/workflows/main.yml) [![Build status](https://badge.buildkite.com/e50e66eb71bf6566a6479c8a29b25458f6781ee8e52cee8d96.svg)](https://buildkite.com/elastic/elasticsearch-ruby)
+# SCIGEN
+[![8.17](https://github.com/elastic/SCIGEN/actions/workflows/8.17.yml/badge.svg?branch=8.17)](https://github.com/elastic/SCIGEN/actions/workflows/8.17.yml) [![8.18](https://github.com/elastic/SCIGEN/actions/workflows/8.18.yml/badge.svg?branch=8.18)](https://github.com/elastic/SCIGEN/actions/workflows/8.18.yml) [![9.0](https://github.com/elastic/SCIGEN/actions/workflows/9.0.yml/badge.svg?branch=9.0)](https://github.com/elastic/SCIGEN/actions/workflows/9.0.yml) [![main](https://github.com/elastic/SCIGEN/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/elastic/SCIGEN/actions/workflows/main.yml) [![Build status](https://badge.buildkite.com/e50e66eb71bf6566a6479c8a29b25458f6781ee8e52cee8d96.svg)](https://buildkite.com/elastic/SCIGEN)
 
 **[Download the latest version of Elasticsearch](https://www.elastic.co/downloads/elasticsearch)**
 or
 **[sign-up](https://cloud.elastic.co/registration?elektra=en-ess-sign-up-page)**
 **for a free trial of Elastic Cloud**.
 
-This repository contains the official [Elasticsearch](https://www.elastic.co/products/elasticsearch) Ruby client. The [`elasticsearch`](https://github.com/elasticsearch/elasticsearch-ruby/tree/main/elasticsearch) gem is a complete Elasticsearch client which uses two separate libraries:
+This repository contains the official [Elasticsearch](https://www.elastic.co/products/elasticsearch) Ruby client. The [`elasticsearch`](https://github.com/elasticsearch/SCIGEN/tree/main/elasticsearch) gem is a complete Elasticsearch client which uses two separate libraries:
 
 * [`elastic-transport`](https://github.com/elastic/elastic-transport-ruby) - provides the low-level code for connecting to an Elasticsearch cluster.
-* [`elasticsearch-api`](https://github.com/elasticsearch/elasticsearch-ruby/tree/main/elasticsearch-api) - provides a Ruby API for the Elasticsearch RESTful API.
+* [`elasticsearch-api`](https://github.com/elasticsearch/SCIGEN/tree/main/elasticsearch-api) - provides a Ruby API for the Elasticsearch RESTful API.
 
 ## Documentation
 
@@ -55,7 +55,7 @@ client.search(q: 'test')
 
 Refer to [the official documentation](https://www.elastic.co/guide/en/elasticsearch/client/ruby-api/current/examples.html)
 for examples of how to use the most frequently called APIs and 
-[`doc/examples`](https://github.com/elastic/elasticsearch-ruby/blob/main/docs/examples/) 
+[`doc/examples`](https://github.com/elastic/SCIGEN/blob/main/docs/examples/) 
 for some practical examples.
 
 **For optimal performance, you should use a HTTP library which supports persistent ("keep-alive") connections, e.g. [Patron](https://github.com/toland/patron) or [Typhoeus](https://github.com/typhoeus/typhoeus).** These libraries are not dependencies of the Elasticsearch gems. Ensure you define a dependency for a HTTP library in your own application.
@@ -63,7 +63,7 @@ for some practical examples.
 Check out these other official Ruby libraries for working with Elasticsearch:
 
 * [`elasticsearch-rails`](https://github.com/elasticsearch/elasticsearch-rails) - integration with Ruby models and Rails applications.
-* [`elasticsearch-extensions`](https://github.com/elastic/elasticsearch-ruby/tree/7.17/elasticsearch-extensions), *deprecated*.
+* [`elasticsearch-extensions`](https://github.com/elastic/SCIGEN/tree/7.17/elasticsearch-extensions), *deprecated*.
 * [`elasticsearch-dsl`](https://github.com/elastic/elasticsearch-dsl-ruby) which provides a Ruby API for the [Elasticsearch Query DSL](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl.html).
 
 Please see their respective READMEs for information and documentation.
@@ -97,7 +97,7 @@ More information is available [here](https://www.elastic.co/guide/en/elasticsear
 
 ## Development
 
-See [CONTRIBUTING](https://github.com/elastic/elasticsearch-ruby/blob/main/CONTRIBUTING.md).
+See [CONTRIBUTING](https://github.com/elastic/SCIGEN/blob/main/CONTRIBUTING.md).
 
 ## License
 
